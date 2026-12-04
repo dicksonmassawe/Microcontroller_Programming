@@ -10,8 +10,8 @@ Students learn to program microcontrollers through real projects: Arduino first,
 |----|-------|--------|
 | 01 | Introduction to microcomputer systems | [Lecture_01_Introduction.pptx](slides/Lecture_01_Introduction.pptx) |
 | 02 | Hardware and architecture | [Lecture_02_Hardware_and_Architecture.pptx](slides/Lecture_02_Hardware_and_Architecture.pptx) |
-| 03 | Electronics and digital I/O | coming soon |
-| 04 | Arduino IDE and sketch structure | coming soon |
+| 03 | Electronics and digital I/O | [Lecture_03_Electronics_and_Digital_IO.pptx](slides/Lecture_03_Electronics_and_Digital_IO.pptx) |
+| 04 | Arduino IDE and sketch structure | [Lecture_04_Arduino_IDE_and_Sketch_Structure.pptx](slides/Lecture_04_Arduino_IDE_and_Sketch_Structure.pptx) |
 | 05 | Variables, data types and control flow | coming soon |
 | 06 | Analog I/O and PWM | coming soon |
 | 07 | Serial communication and debugging | coming soon |
